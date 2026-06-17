@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Datasign — Konsultan Data, AI & Business Solutions. Transformasi data mentah menjadi keputusan bisnis strategis melalui otomatisasi, analitik prediktif, dan dashboard eksekutif.">
+    <meta name="keywords" content="Data Analytics, Business Intelligence, AI Forecasting, Dashboard, Automation, Datasign">
+    <meta name="author" content="Datasign">
+    <title>Datasign — Data, AI & Business Solutions</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ========== NAVIGATION ========== -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo">
+                <img src="logo.png" alt="Datasign" class="logo-img">
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                <li><a href="#insights" class="nav-link">Insights</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#contact" class="nav-link nav-cta-link">Contact Us</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="hero" class="hero">
+        <div class="hero-bg-effects">
+            <div class="hero-grid-overlay"></div>
+            <div class="hero-glow hero-glow--1"></div>
+            <div class="hero-glow hero-glow--2"></div>
+            <div class="hero-particles" id="hero-particles"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge" data-animate="fade-up">
+                    <span class="badge-dot"></span>
+                    Data & AI-Driven Solutions
+                </div>
+                <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                    Transformasi <span class="text-gradient">Data Mentah</span> Menjadi <span class="text-gradient">Keputusan Bisnis</span> yang Cerdas.
+                </h1>
+                <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                    Kami membantu bisnis dan institusi mengoptimalkan proses melalui <strong>otomatisasi</strong>, <strong>restrukturisasi database</strong>, dan <strong>analitik prediktif berbasis AI</strong> — sehingga setiap keputusan didasarkan pada data, bukan asumsi.
+                </p>
+                <div class="hero-cta" data-animate="fade-up" data-delay="300">
+                    <a href="#contact" class="btn btn-primary" id="cta-consultation">
+                        <i class="ph ph-calendar-check"></i>
+                        Book Consultation
+                    </a>
+                    <a href="#portfolio" class="btn btn-secondary" id="cta-projects">
+                        <i class="ph ph-folder-open"></i>
+                        View Projects
+                    </a>
+                </div>
+                <div class="hero-stats" data-animate="fade-up" data-delay="400">
+                    <div class="hero-stat">
+                        <span class="stat-number" data-count="15">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Projects Delivered</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="stat-number" data-count="98">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="stat-number" data-count="4">0</span>
+                        <span class="stat-label">Core Expertise</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual" data-animate="fade-left" data-delay="200">
+                <div class="dashboard-mock">
+                    <div class="dash-header">
+                        <div class="dash-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="dash-title">analytics_overview.ds</span>
+                    </div>
+                    <div class="dash-body">
+                        <div class="dash-chart-area">
+                            <canvas id="heroChart" width="380" height="180"></canvas>
+                        </div>
+                        <div class="dash-metrics">
+                            <div class="dash-metric">
+                                <span class="metric-label">Revenue Growth</span>
+                                <span class="metric-value text-green">+24.8%</span>
+                            </div>
+                            <div class="dash-metric">
+                                <span class="metric-label">Efficiency Rate</span>
+                                <span class="metric-value text-blue">92.3%</span>
+                            </div>
+                            <div class="dash-metric">
+                                <span class="metric-label">Data Processed</span>
+                                <span class="metric-value text-purple">1.2M</span>
+                            </div>
+                        </div>
+                        <div class="dash-bars">
+                            <div class="dash-bar-row">
+                                <span class="bar-label">Q1</span>
+                                <div class="bar-track"><div class="bar-fill" style="--bar-width: 65%" data-bar></div></div>
+                            </div>
+                            <div class="dash-bar-row">
+                                <span class="bar-label">Q2</span>
+                                <div class="bar-track"><div class="bar-fill" style="--bar-width: 82%" data-bar></div></div>
+                            </div>
+                            <div class="dash-bar-row">
+                                <span class="bar-label">Q3</span>
+                                <div class="bar-track"><div class="bar-fill" style="--bar-width: 94%" data-bar></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-label" data-animate="fade-up">
+                <span class="label-line"></span>
+                <span>About Us</span>
+            </div>
+            <div class="about-grid">
+                <div class="about-content" data-animate="fade-up" data-delay="100">
+                    <h2 class="section-title">Bukan Sekadar <span class="text-gradient">Coder</span>. Kami adalah <span class="text-gradient">Problem Solver</span> Bisnis Anda.</h2>
+                    <p class="about-text">
+                        <strong>Datasign</strong> adalah konsultan data dan teknologi yang berfokus pada solusi berbasis bukti. Kami mentransformasi data yang berserakan menjadi arsitektur informasi yang terstruktur, visual yang insightful, dan sistem yang berjalan otomatis — supaya tim Anda bisa fokus pada hal yang paling penting: <em>mengambil keputusan strategis.</em>
+                    </p>
+                    <p class="about-text">
+                        Dengan pendekatan menyeluruh dari hulu ke hilir — mulai dari audit database, pembersihan data, hingga pemodelan AI — kami memastikan setiap solusi tidak hanya teknis, tapi juga relevan secara bisnis.
+                    </p>
+                </div>
+                <div class="about-expertise" data-animate="fade-up" data-delay="200">
+                    <div class="expertise-card">
+                        <div class="expertise-icon">
+                            <i class="ph ph-chart-bar"></i>
+                        </div>
+                        <div class="expertise-info">
+                            <h4>Data Analytics</h4>
+                            <p>Ubah data mentah menjadi insight bisnis yang actionable.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-icon">
+                            <i class="ph ph-gauge"></i>
+                        </div>
+                        <div class="expertise-info">
+                            <h4>Business Intelligence</h4>
+                            <p>Dashboard real-time untuk monitoring KPI dan performa operasional.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-icon">
+                            <i class="ph ph-robot"></i>
+                        </div>
+                        <div class="expertise-info">
+                            <h4>AI Forecasting</h4>
+                            <p>Model prediktif untuk perencanaan dan mitigasi risiko bisnis.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-icon">
+                            <i class="ph ph-lightning"></i>
+                        </div>
+                        <div class="expertise-info">
+                            <h4>Automation</h4>
+                            <p>Otomatisasi proses repetitif agar tim bekerja lebih efisien.</p>
+                        </div>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="expertise-icon">
+                            <i class="ph ph-git-branch"></i>
+                        </div>
+                        <div class="expertise-info">
+                            <h4>Process Improvement</h4>
+                            <p>Audit dan perbaikan alur kerja bisnis berbasis data.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-label" data-animate="fade-up">
+                <span class="label-line"></span>
+                <span>Our Services</span>
+            </div>
+            <h2 class="section-title section-title--center" data-animate="fade-up" data-delay="100">
+                Empat Pilar <span class="text-gradient">Solusi Data</span> untuk Bisnis Anda
+            </h2>
+            <p class="section-desc" data-animate="fade-up" data-delay="150">
+                Setiap pilar layanan kami dilengkapi dengan <strong>Template Query SQL</strong> yang tangguh dan telah teruji di berbagai skenario bisnis.
+            </p>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card" data-animate="fade-up" data-delay="200" id="service-db">
+                    <div class="service-card-glow"></div>
+                    <div class="service-number">01</div>
+                    <div class="service-icon-wrap">
+                        <i class="ph ph-database"></i>
+                    </div>
+                    <h3 class="service-title">Database Engineering & Optimization</h3>
+                    <p class="service-desc">
+                        Fondasi data yang lemah = keputusan yang keliru. Kami melakukan <strong>restrukturisasi ERD</strong>, normalisasi, dan merancang arsitektur database yang skalabel — siap menampung pertumbuhan data bisnis Anda tanpa degradasi performa.
+                    </p>
+                    <ul class="service-tags">
+                        <li>ERD Design</li>
+                        <li>Normalization</li>
+                        <li>SQL Optimization</li>
+                        <li>Data Mapping</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card" data-animate="fade-up" data-delay="300" id="service-dashboard">
+                    <div class="service-card-glow"></div>
+                    <div class="service-number">02</div>
+                    <div class="service-icon-wrap">
+                        <i class="ph ph-chart-line-up"></i>
+                    </div>
+                    <h3 class="service-title">Interactive Dashboarding</h3>
+                    <p class="service-desc">
+                        Data yang tidak divisualisasikan = potensi yang terbuang. Kami membangun <strong>dashboard eksekutif</strong> menggunakan Tableau dan Python Plotly yang memungkinkan pemantauan performa operasional secara real-time, intuitif, dan interaktif.
+                    </p>
+                    <ul class="service-tags">
+                        <li>Tableau</li>
+                        <li>Python Plotly</li>
+                        <li>KPI Tracking</li>
+                        <li>Executive Reports</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card" data-animate="fade-up" data-delay="400" id="service-ai">
+                    <div class="service-card-glow"></div>
+                    <div class="service-number">03</div>
+                    <div class="service-icon-wrap">
+                        <i class="ph ph-brain"></i>
+                    </div>
+                    <h3 class="service-title">AI & Advanced Analytics</h3>
+                    <p class="service-desc">
+                        Dari historis menuju prediktif. Kami mengembangkan model <strong>Machine Learning</strong> — termasuk arsitektur <strong>Hybrid LSTM</strong> — untuk time-series forecasting, evaluasi program, dan deteksi anomali yang membantu Anda bertindak sebelum masalah muncul.
+                    </p>
+                    <ul class="service-tags">
+                        <li>Machine Learning</li>
+                        <li>Hybrid LSTM</li>
+                        <li>Forecasting</li>
+                        <li>Anomaly Detection</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card" data-animate="fade-up" data-delay="500" id="service-automation">
+                    <div class="service-card-glow"></div>
+                    <div class="service-number">04</div>
+                    <div class="service-icon-wrap">
+                        <i class="ph ph-gear-six"></i>
+                    </div>
+                    <h3 class="service-title">Automation & Data Scraping</h3>
+                    <p class="service-desc">
+                        Biarkan mesin bekerja untuk Anda. Kami membangun sistem <strong>pengumpulan data otomatis</strong> yang mampu memantau isu publik, tren pasar, hingga notifikasi sistem — sehingga Anda selalu selangkah lebih maju dari kompetitor.
+                    </p>
+                    <ul class="service-tags">
+                        <li>Web Scraping</li>
+                        <li>Automated Reports</li>
+                        <li>Alert System</li>
+                        <li>Market Monitoring</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PORTFOLIO SECTION ========== -->
+    <section id="portfolio" class="section portfolio">
+        <div class="container">
+            <div class="section-label" data-animate="fade-up">
+                <span class="label-line"></span>
+                <span>Portfolio</span>
+            </div>
+            <h2 class="section-title section-title--center" data-animate="fade-up" data-delay="100">
+                <span class="text-gradient">Proyek Nyata</span>, Dampak Terukur
+            </h2>
+            <p class="section-desc" data-animate="fade-up" data-delay="150">
+                Setiap studi kasus mencerminkan komitmen kami menghasilkan solusi yang tidak hanya teknis, tetapi juga strategis.
+            </p>
+
+            <div class="portfolio-grid portfolio-grid--home2x2">
+                <!-- Featured 1 -->
+                <a href="https://public.tableau.com/app/profile/anton.mahendra/viz/cobasupplychainanalysis/Dashboard1" target="_blank" rel="noopener" class="portfolio-card" data-animate="fade-up" data-delay="200" id="project-supply-chain">
+                    <div class="portfolio-card-inner">
+                        <div class="portfolio-visual portfolio-visual--img">
+                            <img src="images/supply-chain.png" alt="Supply Chain Dashboard" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-img-overlay">
+                                <span class="portfolio-view-btn"><i class="ph ph-arrow-square-out"></i> View Live</span>
+                            </div>
+                            <div class="portfolio-category">Supply Chain</div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Supply Chain & Program Evaluation</h3>
+                            <p>Analisis bottleneck distribusi pupuk organik cair dan rekomendasi strategis untuk efisiensi rantai pasok.</p>
+                            <div class="portfolio-tech">
+                                <span>Tableau</span>
+                                <span>Data Analysis</span>
+                                <span>Supply Chain</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Featured 2 -->
+                <a href="https://public.tableau.com/views/tessss/Inventorydashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank" rel="noopener" class="portfolio-card" data-animate="fade-up" data-delay="300" id="project-inventory">
+                    <div class="portfolio-card-inner">
+                        <div class="portfolio-visual portfolio-visual--img">
+                            <img src="images/inventory-dashboard.png" alt="Inventory Dashboard" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-img-overlay">
+                                <span class="portfolio-view-btn"><i class="ph ph-arrow-square-out"></i> View Live</span>
+                            </div>
+                            <div class="portfolio-category">Inventory & Logistics</div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Inventory & Shipment Analytics</h3>
+                            <p>Dashboard analitik inventaris global: peta keterlambatan, tren pengiriman, dan level stok produk utama.</p>
+                            <div class="portfolio-tech">
+                                <span>Tableau</span>
+                                <span>Inventory</span>
+                                <span>Shipment Tracking</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Featured 3 -->
+                <div class="portfolio-card" data-animate="fade-up" data-delay="400" id="project-mbg">
+                    <div class="portfolio-card-inner">
+                        <div class="portfolio-visual portfolio-visual--img">
+                            <img src="images/mbg-sentiment.png" alt="MBG Sentiment Analysis" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-img-overlay">
+                                <span class="portfolio-view-btn"><i class="ph ph-eye"></i> Detail Proyek</span>
+                            </div>
+                            <div class="portfolio-category">Sentiment Analysis</div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Analisis Sentimen MBG & Motor Listrik</h3>
+                            <p>Analisis sentimen media sosial terhadap kontroversi pengadaan motor listrik pada program Makan Bergizi Gratis.</p>
+                            <div class="portfolio-tech">
+                                <span>NLP</span>
+                                <span>SVM</span>
+                                <span>Naive Bayes</span>
+                                <span>SMOTE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured 4 -->
+                <a href="https://docs.google.com/spreadsheets/d/1u8-GNmXjXhe6mgs1egIWzaO5cwZeLsoM5z92cEGFcu4/edit?usp=sharing" target="_blank" rel="noopener" class="portfolio-card" data-animate="fade-up" data-delay="500" id="project-sparepart">
+                    <div class="portfolio-card-inner">
+                        <div class="portfolio-visual portfolio-visual--img">
+                            <img src="images/sparepart-dashboard.png" alt="Customer Behavior & Sales Dashboard" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-img-overlay">
+                                <span class="portfolio-view-btn"><i class="ph ph-arrow-square-out"></i> View Data</span>
+                            </div>
+                            <div class="portfolio-category">Sales Analytics</div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Spare Part Sales Dashboard</h3>
+                            <p>Dashboard penjualan spare part mobil: analisis perilaku pelanggan, tren revenue, dan performa mekanik.</p>
+                            <div class="portfolio-tech">
+                                <span>Google Sheets</span>
+                                <span>Sales Analytics</span>
+                                <span>Customer Behavior</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="portfolio-cta" data-animate="fade-up" data-delay="500">
+                <a href="portfolio.html" class="btn btn-secondary" id="cta-all-projects">
+                    <i class="ph ph-squares-four"></i>
+                    Lihat Semua Proyek
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== INSIGHTS SECTION ========== -->
+    <section id="insights" class="section insights">
+        <div class="container">
+            <div class="section-label" data-animate="fade-up">
+                <span class="label-line"></span>
+                <span>Business Insights</span>
+            </div>
+            <h2 class="section-title section-title--center" data-animate="fade-up" data-delay="100">
+                Perspektif & <span class="text-gradient">Insight</span> Terkini
+            </h2>
+            <p class="section-desc" data-animate="fade-up" data-delay="150">
+                Artikel dan analisis dari tim Datasign seputar data, kebijakan publik, dan transformasi digital.
+            </p>
+
+            <div class="insights-grid">
+                <article class="insight-card" data-animate="fade-up" data-delay="200" id="insight-1">
+                    <div class="insight-meta">
+                        <span class="insight-tag">Data Strategy</span>
+                        <span class="insight-date">May 2026</span>
+                    </div>
+                    <h3>Mengapa 80% Proyek Data Gagal: Kesalahan Arsitektur Database yang Sering Diabaikan UMKM & Instansi</h3>
+                    <p>Sebagian besar kegagalan proyek data bukan karena algoritma, melainkan fondasi database yang rapuh. Pelajari pola kesalahan yang paling sering kami temui di lapangan.</p>
+                    <a href="#" class="insight-link">Baca Selengkapnya <i class="ph ph-arrow-right"></i></a>
+                </article>
+
+                <article class="insight-card" data-animate="fade-up" data-delay="300" id="insight-2">
+                    <div class="insight-meta">
+                        <span class="insight-tag">Public Policy</span>
+                        <span class="insight-date">Apr 2026</span>
+                    </div>
+                    <h3>Dari Keluhan Warga ke Kebijakan: Bagaimana Data Scraping Membantu Pemerintah Daerah Merespons Lebih Cepat</h3>
+                    <p>Studi kasus tentang bagaimana penambangan data media sosial dan portal pengaduan dapat diubah menjadi peta prioritas pembangunan infrastruktur.</p>
+                    <a href="#" class="insight-link">Baca Selengkapnya <i class="ph ph-arrow-right"></i></a>
+                </article>
+
+                <article class="insight-card" data-animate="fade-up" data-delay="400" id="insight-3">
+                    <div class="insight-meta">
+                        <span class="insight-tag">AI & Automation</span>
+                        <span class="insight-date">Mar 2026</span>
+                    </div>
+                    <h3>Hybrid LSTM untuk Forecasting Bisnis: Kapan AI Layak Digunakan dan Kapan Cukup dengan Statistik Klasik?</h3>
+                    <p>Tidak semua masalah membutuhkan AI. Kami membagikan framework keputusan untuk menentukan kapan investasi model ML benar-benar memberikan ROI yang signifikan.</p>
+                    <a href="#" class="insight-link">Baca Selengkapnya <i class="ph ph-arrow-right"></i></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRICING SECTION ========== -->
+    <section id="pricing" class="section pricing">
+        <div class="container">
+            <div class="section-label" data-animate="fade-up">
+                <span class="label-line"></span>
+                <span>Pricing & Timeline</span>
+            </div>
+            <h2 class="section-title section-title--center" data-animate="fade-up" data-delay="100">
+                Skema Kerja & <span class="text-gradient">Investasi</span>
+            </h2>
+            <p class="section-desc" data-animate="fade-up" data-delay="150">
+                Transparansi adalah prinsip kami. Berikut gambaran jelas tentang apa yang Anda dapatkan.
+            </p>
+
+            <div class="pricing-layout">
+                <div class="pricing-main" data-animate="fade-up" data-delay="200">
+                    <div class="pricing-card">
+                        <div class="pricing-card-glow"></div>
+                        <div class="pricing-header">
+                            <span class="pricing-badge">Full-Service Package</span>
+                            <div class="pricing-amount">
+                                <span class="pricing-currency">Rp</span>
+                                <span class="pricing-value">7 – 12</span>
+                                <span class="pricing-unit">Juta</span>
+                            </div>
+                            <p class="pricing-note">Tergantung kompleksitas dan cakupan proyek</p>
+                        </div>
+                        <div class="pricing-divider"></div>
+                        <div class="pricing-details">
+                            <div class="pricing-detail-row">
+                                <div class="detail-icon"><i class="ph ph-clock"></i></div>
+                                <div class="detail-info">
+                                    <strong>Estimasi Pengerjaan</strong>
+                                    <span>31 – 41 hari kerja</span>
+                                </div>
+                            </div>
+                            <div class="pricing-detail-row">
+                                <div class="detail-icon"><i class="ph ph-arrows-clockwise"></i></div>
+                                <div class="detail-info">
+                                    <strong>Revisi</strong>
+                                    <span>3x revisi minor termasuk</span>
+                                </div>
+                            </div>
+                            <div class="pricing-detail-row">
+                                <div class="detail-icon"><i class="ph ph-headset"></i></div>
+                                <div class="detail-info">
+                                    <strong>Post-Delivery Support</strong>
+                                    <span>14 hari support setelah serah terima</span>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#contact" class="btn btn-primary btn-full" id="cta-pricing">
+                            <i class="ph ph-calendar-check"></i>
+                            Mulai Konsultasi
+                        </a>
+                    </div>
+                </div>
+
+                <div class="pricing-deliverables" data-animate="fade-up" data-delay="300">
+                    <h3 class="deliverables-title">Deliverables yang Anda Terima</h3>
+                    <div class="deliverables-list">
+                        <div class="deliverable-item">
+                            <div class="deliverable-check"><i class="ph ph-check-circle"></i></div>
+                            <div>
+                                <strong>File ERD</strong>
+                                <p>Diagram relasi entitas yang terdokumentasi rapi</p>
+                            </div>
+                        </div>
+                        <div class="deliverable-item">
+                            <div class="deliverable-check"><i class="ph ph-check-circle"></i></div>
+                            <div>
+                                <strong>Database Mapping</strong>
+                                <p>Pemetaan struktur data end-to-end</p>
+                            </div>
+                        </div>
+                        <div class="deliverable-item">
+                            <div class="deliverable-check"><i class="ph ph-check-circle"></i></div>
+                            <div>
+                                <strong>Template SQL</strong>
+                                <p>Query template siap pakai untuk berbagai skenario</p>
+                            </div>
+                        </div>
+                        <div class="deliverable-item">
+                            <div class="deliverable-check"><i class="ph ph-check-circle"></i></div>
+                            <div>
+                                <strong>Dashboard Final</strong>
+                                <p>Dashboard interaktif siap deploy</p>
+                            </div>
+                        </div>
+                        <div class="deliverable-item">
+                            <div class="deliverable-check"><i class="ph ph-check-circle"></i></div>
+                            <div>
+                                <strong>Laporan Rekomendasi</strong>
+                                <p>Dokumen strategis dengan action items</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Process Steps -->
+            <div class="process-steps" data-animate="fade-up" data-delay="400">
+                <h3 class="process-title">Bagaimana Kami Bekerja</h3>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="step-num">01</div>
+                        <h4>Discovery</h4>
+                        <p>Konsultasi awal untuk memahami masalah, kebutuhan, dan tujuan bisnis Anda.</p>
+                    </div>
+                    <div class="step-connector"><i class="ph ph-arrow-right"></i></div>
+                    <div class="step-card">
+                        <div class="step-num">02</div>
+                        <h4>Blueprint</h4>
+                        <p>Perancangan arsitektur data, ERD, dan roadmap teknis yang disetujui bersama.</p>
+                    </div>
+                    <div class="step-connector"><i class="ph ph-arrow-right"></i></div>
+                    <div class="step-card">
+                        <div class="step-num">03</div>
+                        <h4>Build & Iterate</h4>
+                        <p>Eksekusi pengembangan dengan milestone review dan revisi terstruktur.</p>
+                    </div>
+                    <div class="step-connector"><i class="ph ph-arrow-right"></i></div>
+                    <div class="step-card">
+                        <div class="step-num">04</div>
+                        <h4>Deliver & Support</h4>
+                        <p>Serah terima deliverables lengkap dengan 14 hari dukungan pasca-proyek.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-label" data-animate="fade-up">
+                <span class="label-line"></span>
+                <span>Get in Touch</span>
+            </div>
+            <h2 class="section-title section-title--center" data-animate="fade-up" data-delay="100">
+                Siap <span class="text-gradient">Bertransformasi</span>?
+            </h2>
+            <p class="section-desc" data-animate="fade-up" data-delay="150">
+                Ceritakan tantangan data Anda. Kami siap mendengarkan dan merancang solusi yang tepat.
+            </p>
+
+            <div class="contact-layout">
+                <div class="contact-info" data-animate="fade-up" data-delay="200">
+                    <div class="contact-info-card">
+                        <h3>Mari Berdiskusi</h3>
+                        <p>Hubungi kami melalui channel yang paling nyaman untuk Anda. Konsultasi awal bersifat gratis dan tanpa komitmen.</p>
+
+                        <div class="contact-channels">
+                            <a href="mailto:hello@datasign.id" class="contact-channel" id="contact-email">
+                                <div class="channel-icon"><i class="ph ph-envelope-simple"></i></div>
+                                <div class="channel-info">
+                                    <strong>Email</strong>
+                                    <span>hello@datasign.id</span>
+                                </div>
+                            </a>
+                            <a href="https://wa.me/6281234567890" class="contact-channel" id="contact-whatsapp" target="_blank" rel="noopener">
+                                <div class="channel-icon"><i class="ph ph-whatsapp-logo"></i></div>
+                                <div class="channel-info">
+                                    <strong>WhatsApp</strong>
+                                    <span>+62 812-3456-7890</span>
+                                </div>
+                            </a>
+                            <a href="https://linkedin.com/company/datasign" class="contact-channel" id="contact-linkedin" target="_blank" rel="noopener">
+                                <div class="channel-icon"><i class="ph ph-linkedin-logo"></i></div>
+                                <div class="channel-info">
+                                    <strong>LinkedIn</strong>
+                                    <span>Datasign</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrap" data-animate="fade-up" data-delay="300">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="form-name">Nama Lengkap</label>
+                            <input type="text" id="form-name" name="name" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" name="email" placeholder="email@perusahaan.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-company">Perusahaan / Instansi</label>
+                                <input type="text" id="form-company" name="company" placeholder="Nama organisasi">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-service">Layanan yang Dibutuhkan</label>
+                            <select id="form-service" name="service">
+                                <option value="" disabled selected>Pilih layanan...</option>
+                                <option value="database">Database Engineering & Optimization</option>
+                                <option value="dashboard">Interactive Dashboarding</option>
+                                <option value="ai">AI & Advanced Analytics</option>
+                                <option value="automation">Automation & Data Scraping</option>
+                                <option value="full">Full-Service Package</option>
+                                <option value="other">Lainnya / Konsultasi Umum</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Detail Kebutuhan</label>
+                            <textarea id="form-message" name="message" rows="4" placeholder="Ceritakan secara singkat tantangan data yang Anda hadapi..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="form-submit">
+                            <i class="ph ph-paper-plane-tilt"></i>
+                            Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">
+                        <img src="logo.png" alt="Datasign" class="logo-img">
+                    </a>
+                    <p class="footer-desc">Data, AI & Business Solutions. Mengubah data mentah menjadi keputusan strategis yang terukur.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navigation</h4>
+                        <a href="#about">About</a>
+                        <a href="#services">Services</a>
+                        <a href="#portfolio">Portfolio</a>
+                        <a href="#insights">Insights</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Services</h4>
+                        <a href="#service-db">Database Engineering</a>
+                        <a href="#service-dashboard">Dashboarding</a>
+                        <a href="#service-ai">AI Analytics</a>
+                        <a href="#service-automation">Automation</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="mailto:hello@datasign.id">Email</a>
+                        <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp</a>
+                        <a href="https://linkedin.com/company/datasign" target="_blank" rel="noopener">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Datasign. All rights reserved.</p>
+                <p>Crafted with precision & data-driven passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

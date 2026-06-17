@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Datasign — Kumpulan proyek data analytics, dashboard, AI forecasting, dan automation yang telah kami kerjakan untuk berbagai klien.">
+    <meta name="keywords" content="Portfolio, Data Analytics, Dashboard, AI, Automation, Datasign">
+    <meta name="author" content="Datasign">
+    <title>Portfolio — Datasign</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ========== NAVIGATION ========== -->
+    <nav id="navbar" class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo" id="nav-logo">
+                <img src="logo.png" alt="Datasign" class="logo-img">
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#services" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link active-link">Portfolio</a></li>
+                <li><a href="index.html#insights" class="nav-link">Insights</a></li>
+                <li><a href="index.html#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="index.html#contact" class="nav-link nav-cta-link">Contact Us</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== PORTFOLIO HERO ========== -->
+    <section class="portfolio-hero">
+        <div class="hero-bg-effects">
+            <div class="hero-grid-overlay"></div>
+            <div class="hero-glow hero-glow--1"></div>
+            <div class="hero-glow hero-glow--2"></div>
+        </div>
+        <div class="container">
+            <div class="section-label" data-animate="fade-up">
+                <span class="label-line"></span>
+                <span>Our Work</span>
+            </div>
+            <h1 class="section-title" data-animate="fade-up" data-delay="100" style="font-size: clamp(2.5rem, 5vw, 3.5rem);">
+                Seluruh <span class="text-gradient">Proyek</span> Kami
+            </h1>
+            <p class="portfolio-hero-desc" data-animate="fade-up" data-delay="200">
+                Dari analisis rantai pasok hingga pemodelan sentimen AI — setiap proyek dirancang untuk menghasilkan dampak bisnis yang terukur dan keputusan strategis berbasis data.
+            </p>
+
+            <!-- Filter Tabs -->
+            <div class="portfolio-filters" data-animate="fade-up" data-delay="300">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="dashboard">Dashboard</button>
+                <button class="filter-btn" data-filter="analytics">Analytics & AI</button>
+                <button class="filter-btn" data-filter="sales">Sales & CRM</button>
+                <button class="filter-btn" data-filter="database">Database</button>
+                <button class="filter-btn" data-filter="scraping">Scraping</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ALL PROJECTS ========== -->
+    <section class="section portfolio-full">
+        <div class="container">
+            <div class="portfolio-grid portfolio-grid--full">
+
+                <!-- Project 1: Supply Chain -->
+                <a href="https://public.tableau.com/app/profile/anton.mahendra/viz/cobasupplychainanalysis/Dashboard1" target="_blank" rel="noopener" class="portfolio-card" data-animate="fade-up" data-delay="100" data-category="dashboard analytics">
+                    <div class="portfolio-card-inner">
+                        <div class="portfolio-visual portfolio-visual--img">
+                            <img src="images/supply-chain.png" alt="Supply Chain Dashboard" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-img-overlay">
+                                <span class="portfolio-view-btn"><i class="ph ph-arrow-square-out"></i> View Live Dashboard</span>
+                            </div>
+                            <div class="portfolio-category">Supply Chain</div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Supply Chain & Program Evaluation</h3>
+                            <p>Analisis bottleneck pada distribusi pupuk organik cair dengan pemodelan rantai pasok end-to-end, menghasilkan rekomendasi strategis yang meningkatkan efisiensi distribusi secara signifikan.</p>
+                            <div class="portfolio-tech">
+                                <span>Tableau</span>
+                                <span>Data Analysis</span>
+                                <span>Supply Chain</span>
+                                <span>Strategic Recommendation</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 2: Inventory -->
+                <a href="https://public.tableau.com/views/tessss/Inventorydashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank" rel="noopener" class="portfolio-card" data-animate="fade-up" data-delay="200" data-category="dashboard analytics">
+                    <div class="portfolio-card-inner">
+                        <div class="portfolio-visual portfolio-visual--img">
+                            <img src="images/inventory-dashboard.png" alt="Inventory Dashboard" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-img-overlay">
+                                <span class="portfolio-view-btn"><i class="ph ph-arrow-square-out"></i> View Live Dashboard</span>
+                            </div>
+                            <div class="portfolio-category">Inventory & Logistics</div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Inventory & Shipment Analytics Dashboard</h3>
+                            <p>Dashboard analitik inventaris dan pengiriman yang memvisualisasikan peta keterlambatan pasar global, tren pengiriman, volume pesanan per kuartal, dan level stok 12 kategori produk utama untuk optimasi supply chain.</p>
+                            <div class="portfolio-tech">
+                                <span>Tableau</span>
+                                <span>Inventory Analytics</span>
+                                <span>Shipment Tracking</span>
+                                <span>Stock Management</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 3: MBG Sentiment -->
+                <div class="portfolio-card" data-animate="fade-up" data-delay="300" data-category="analytics scraping">
+                    <div class="portfolio-card-inner">
+                        <div class="portfolio-visual portfolio-visual--img">
+                            <img src="images/mbg-sentiment.png" alt="MBG Sentiment Analysis" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-img-overlay">
+                                <span class="portfolio-view-btn"><i class="ph ph-eye"></i> Detail Proyek</span>
+                            </div>
+                            <div class="portfolio-category">Sentiment Analysis</div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Analisis Sentimen MBG & Motor Listrik</h3>
+                            <p>Analisis sentimen komentar media sosial terhadap kontroversi pengadaan motor listrik pada program Makan Bergizi Gratis. Menggunakan model Naive Bayes dan SVM dengan teknik SMOTE untuk mengatasi ketidakseimbangan kelas, menghasilkan akurasi hingga 93%.</p>
+                            <div class="portfolio-tech">
+                                <span>NLP</span>
+                                <span>SVM</span>
+                                <span>Naive Bayes</span>
+                                <span>SMOTE</span>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Spare Part Sales -->
+                <a href="https://docs.google.com/spreadsheets/d/1u8-GNmXjXhe6mgs1egIWzaO5cwZeLsoM5z92cEGFcu4/edit?usp=sharing" target="_blank" rel="noopener" class="portfolio-card" data-animate="fade-up" data-delay="350" data-category="dashboard sales analytics">
+                    <div class="portfolio-card-inner">
+                        <div class="portfolio-visual portfolio-visual--img">
+                            <img src="images/sparepart-dashboard.png" alt="Customer Behavior & Sales Dashboard" class="portfolio-img" loading="lazy">
+                            <div class="portfolio-img-overlay">
+                                <span class="portfolio-view-btn"><i class="ph ph-arrow-square-out"></i> View Data Source</span>
+                            </div>
+                            <div class="portfolio-category">Sales Analytics</div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Customer Behavior & Spare Part Sales Dashboard</h3>
+                            <p>Dashboard penjualan spare part mobil yang menganalisis perilaku pelanggan, tren revenue & profit mingguan, profitabilitas per kategori, revenue berdasarkan status member, performa mekanik, serta top items berdasarkan volume dan margin.</p>
+                            <div class="portfolio-tech">
+                                <span>Google Sheets</span>
+                                <span>Sales Analytics</span>
+                                <span>Customer Behavior</span>
+                                <span>Revenue Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 5: Livestock -->
+                <div class="portfolio-card" data-animate="fade-up" data-delay="400" data-category="dashboard">
+                    <div class="portfolio-card-inner">
+                        <div class="portfolio-visual portfolio-visual--icon">
+                            <div class="portfolio-icon-large">
+                                <i class="ph ph-chart-pie-slice"></i>
+                            </div>
+                            <div class="portfolio-category">Dashboard & Visualization</div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Livestock Traffic & Population Dashboard</h3>
+                            <p>Dashboard terintegrasi untuk memvisualisasikan lalu lintas ternak dan populasi unggas secara real-time, membantu dinas terkait mengambil keputusan berbasis data untuk pengelolaan peternakan regional.</p>
+                            <div class="portfolio-tech">
+                                <span>Python Plotly</span>
+                                <span>Interactive Dashboard</span>
+                                <span>Government</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Education -->
+                <div class="portfolio-card" data-animate="fade-up" data-delay="500" data-category="database">
+                    <div class="portfolio-card-inner">
+                        <div class="portfolio-visual portfolio-visual--icon">
+                            <div class="portfolio-icon-large">
+                                <i class="ph ph-graduation-cap"></i>
+                            </div>
+                            <div class="portfolio-category">Database & Automation</div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Education Platform Database System</h3>
+                            <p>Pengembangan arsitektur database SQL lengkap untuk platform edukasi, termasuk automasi monitoring kinerja tutor dan sistem pelacakan progres siswa yang efisien.</p>
+                            <div class="portfolio-tech">
+                                <span>SQL</span>
+                                <span>ERD Design</span>
+                                <span>Monitoring Automation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Public Infrastructure Sentiment -->
+                <div class="portfolio-card" data-animate="fade-up" data-delay="600" data-category="scraping analytics">
+                    <div class="portfolio-card-inner">
+                        <div class="portfolio-visual portfolio-visual--icon">
+                            <div class="portfolio-icon-large">
+                                <i class="ph ph-megaphone"></i>
+                            </div>
+                            <div class="portfolio-category">Scraping & Public Policy</div>
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Public Infrastructure Sentiment Scraping</h3>
+                            <p>Sistem penambangan data otomatis untuk mengidentifikasi isu sosial dan infrastruktur publik (seperti jalan rusak), menyediakan insight berbasis sentimen untuk pengambilan kebijakan yang lebih responsif.</p>
+                            <div class="portfolio-tech">
+                                <span>Web Scraping</span>
+                                <span>Sentiment Analysis</span>
+                                <span>Public Policy</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA SECTION ========== -->
+    <section class="section portfolio-cta-section">
+        <div class="container">
+            <div class="cta-box" data-animate="fade-up">
+                <h2>Punya Tantangan Data yang Serupa?</h2>
+                <p>Ceritakan kebutuhan Anda dan mari kami rancang solusi yang tepat sasaran.</p>
+                <a href="index.html#contact" class="btn btn-primary">
+                    <i class="ph ph-calendar-check"></i>
+                    Book Consultation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <img src="logo.png" alt="Datasign" class="logo-img">
+                    </a>
+                    <p class="footer-desc">Data, AI & Business Solutions. Mengubah data mentah menjadi keputusan strategis yang terukur.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Navigation</h4>
+                        <a href="index.html#about">About</a>
+                        <a href="index.html#services">Services</a>
+                        <a href="portfolio.html">Portfolio</a>
+                        <a href="index.html#insights">Insights</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Services</h4>
+                        <a href="index.html#service-db">Database Engineering</a>
+                        <a href="index.html#service-dashboard">Dashboarding</a>
+                        <a href="index.html#service-ai">AI Analytics</a>
+                        <a href="index.html#service-automation">Automation</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="mailto:hello@datasign.id">Email</a>
+                        <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp</a>
+                        <a href="https://linkedin.com/company/datasign" target="_blank" rel="noopener">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Datasign. All rights reserved.</p>
+                <p>Crafted with precision & data-driven passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Portfolio Filter
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const cards = document.querySelectorAll('.portfolio-grid--full .portfolio-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const filter = btn.dataset.filter;
+
+                    cards.forEach(card => {
+                        const categories = card.dataset.category || '';
+                        if (filter === 'all' || categories.includes(filter)) {
+                            card.style.display = '';
+                            card.style.opacity = '0';
+                            card.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                card.style.opacity = '1';
+                                card.style.transform = 'translateY(0)';
+                            }, 50);
+                        } else {
+                            card.style.opacity = '0';
+                            card.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                card.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
